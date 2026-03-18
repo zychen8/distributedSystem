@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="hw6a:war">
+    <output-path>$PROJECT_DIR$/out/artifacts/hw6a</output-path>
+    <root id="archive" name="hw6a_war.war">
+      <element id="artifact" artifact-name="hw6a:war exploded" />
+    </root>
+  </artifact>
+</component>
